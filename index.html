@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f9f8f5"><meta name="description" content="NOMA, une sélection d’objets pour votre quotidien."><title>NOMA — Les essentiels du quotidien</title><link rel="stylesheet" href="style.css"><script defer src="products.js"></script><script defer src="app.js"></script></head>
+<body>
+<div class="notice"><span>Boutique de démonstration</span><span class="notice-right">Suisse · CHF</span></div>
+<header class="header"><div class="header-inner">
+<button class="icon mobile-menu" id="mobile-menu" aria-label="Ouvrir le menu">☰</button>
+<a class="wordmark" href="#accueil" aria-label="Noma, accueil">noma<span>.</span></a>
+<nav id="nav" aria-label="Navigation principale"><a href="#boutique">Tout voir</a><a href="#Maison">Maison</a><a href="#Tech">Tech</a><a href="#Lifestyle">Lifestyle</a><a href="#Voyage">Voyage</a></nav>
+<div class="header-actions"><button class="icon" id="search" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.5 4.5"/></svg></button><button class="icon favorite-icon" id="favorites" aria-label="Favoris"><svg viewBox="0 0 24 24"><path d="M20.8 8.6c0 4.3-8.8 9.7-8.8 9.7S3.2 12.9 3.2 8.6a4.6 4.6 0 0 1 8.8-1.9 4.6 4.6 0 0 1 8.8 1.9Z"/></svg></button><button id="cart-button" class="bag-button" aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span id="cart-count">0</span></button></div>
+</div></header>
+<main id="main"></main>
+<footer><div class="footer-inner"><div class="footer-intro"><a class="wordmark" href="#accueil">noma<span>.</span></a><p>Des objets choisis pour le quotidien.</p><p class="muted">Suisse · CHF</p></div><div><h3>Explorer</h3><a href="#boutique">Toute la collection</a><a href="#Maison">Maison</a><a href="#Tech">Tech</a><a href="#Lifestyle">Lifestyle</a><a href="#Voyage">Voyage</a></div><div><h3>Aide</h3><button data-info="livraison">Livraison & retours</button><button data-info="paiement">Paiement</button><button data-info="contact">Contact</button><button data-info="legal">Informations légales</button></div></div><div class="footer-bottom"><span>© <span id="year"></span> NOMA</span><span>Catalogue de présentation · Vente non activée</span></div></footer>
+<dialog id="cart-dialog"><div class="drawer-head"><h2>Votre panier <span id="drawer-count"></span></h2><button class="close" data-close aria-label="Fermer">×</button></div><div id="cart-content"></div></dialog>
+<dialog id="modal"><div class="modal-inner"><button class="close modal-close" data-close aria-label="Fermer">×</button><div id="modal-content"></div></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
